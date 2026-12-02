@@ -69,6 +69,7 @@ executable advent-of-code2025
     other-modules:
         Common
         Day1
+        Day2
         Parser
 
     build-depends:
