@@ -7,6 +7,7 @@ evaluateAndPrint :: (Show a) => String -> IO a -> IO ()
 evaluateAndPrint s m = do
     startTime <- getCurrentTime
     answer <- m
+    putStr $ s ++ " : " ++ show answer
     endTime <- getCurrentTime
     let time = diffUTCTime endTime startTime
-    putStrLn $ s ++ " : " ++ show answer ++ " ; took " ++ show time ++ " to execute"
+    putStr $ " ; took " ++ show time ++ " to execute\n"
