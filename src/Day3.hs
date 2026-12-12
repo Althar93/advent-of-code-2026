@@ -1,7 +1,5 @@
 module Day3 (answers) where
 
-import Debug.Trace
-import Data.Maybe
 import Data.List
 
 testInputFile :: String

@@ -1,10 +1,5 @@
 module Day4 (answers) where
 
-import Debug.Trace
-import Data.List
-import Data.Ord
-import Data.Function
-import Data.Foldable
 import Data.Maybe
 import Data.List.Split
 import Control.Monad
